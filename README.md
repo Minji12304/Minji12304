@@ -33,6 +33,10 @@
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Minji12304&repo=Especialistas_pluginWP&theme=dark"/>
 </a>
 
+<a href="https://github.com/Minji12304/SMTP-Local-WP.git">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Minji12304&repo=SMTP-Local-WP&theme=dark"/>
+</a>
+
 <a href="https://github.com/Minji12304/Lynxis.git">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Minji12304&repo=Lynxis&theme=dark" />
 </a> 
